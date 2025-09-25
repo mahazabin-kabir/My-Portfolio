@@ -1,0 +1,89 @@
+:root,
+:root[data-bs-theme="dark"]{
+                    --brand: rgb(164, 211, 128);
+                    --brand-2: rgb(239, 183, 81);
+                    --bs-body-bg:rgb(142, 172, 22);
+                    --bs-body-color: rgb(34, 95, 4);
+                    --bs-secondary-color:rgb(60, 77, 55);
+                    --bs-border-color:rgb(210, 241, 31);
+                    --card-bg: rgb(73, 52, 13);
+                    --panel-bg: rgb(247, 205, 126);
+                    --shadow: 0 10px 24px rgb(3, 22, 8);
+
+
+
+}
+.btn-primary{
+                    --bs-btn-bg: var(--brand);
+                    --bs-btn-border-color:var(--brand);
+                    --bs-btn-hover-bg: color-mix(in oklab,var(--brand),#fff 10%);
+                    --bs-btn-hover-border-color: color-mix(in oklab, var(--brand), #fff 10%);
+
+
+}.btn-outline-secondary {
+  --bs-btn-color: var(--bs-body-color);
+  --bs-btn-border-color: var(--bs-border-color);
+}
+.btn-outline-secondary:hover {
+    background: color-mix(inoklab, var(--bs-body-color), transparent 90%);
+}
+
+body{
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    
+}
+.section{
+    padding: clamp(56px, 8vw, 96px);
+    position: relative;
+}
+.section-title{
+    margin-bottom: 18px;
+    font-size: 28px;
+}
+
+.pills, .tags{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+}
+.badge, .tag{
+    padding: 6px 10px;
+  height: 30px;
+    background: color-mix(in oklab, var(--brand),transparent 85%);
+    border: 1px solid var(--bs-border-color);
+    font-weight: normal;
+    color: var(--bs-body-color);
+}
+#form-details {
+   display: flex;
+   margin: 30px;
+   justify-content: space-between;
+   padding: 80px;
+   border: 1px solid rgb(239, 235, 235);
+   background-color: rgb(36, 46, 23);
+   color: #fff;
+}
+#form-details form{
+   width: 65%;
+   display: flex;
+   align-items: flex-start;
+   flex-direction: column;
+}
+#form-details form input, 
+#form-details form textarea{
+   width:100%;
+   padding: 12px 15px;
+   outline: none;
+   margin-bottom: 20px;
+   border: 2px solid white;
+
+}
+.radient{
+                    color: black;
+}
+.row{
+                    box-shadow: 0 10px 24px rgb(3, 22, 8);
+                    border-color: cadetblue;
+}
